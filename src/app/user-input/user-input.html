@@ -1,0 +1,29 @@
+<form (ngSubmit)="onSubmit()">
+  <p>
+    <label for="initialInvestment">INITIAL INVESTMENT</label>
+    <input class="input-group" type="number" id="initialInvestment" name="initialInvestment" [(ngModel)]="initialInvestment" />
+  </p>
+
+  <!-- <p>
+      <label for="title2">Title</label>
+      <input type="text" id="title2" name="title2" [(ngModel)]="enteredTitle" />
+    </p>  data entered in the above title also gets typed automatically in this title(this is two way binding)    -->
+  <p>
+    <label for="annualInvestment">ANNUAL INVESTMENT</label>
+    <input class="input-group" type="number" id="annualInvestment" name="annualInvestment" [(ngModel)]="annualInvestment" />
+  </p>
+
+  <p>
+    <label for="expectedReturn">EXPECTED RETURN</label>
+    <input class="input-group" type="number" id="expectedReturn" name="expectedReturn" [(ngModel)]="expectedReturn" />
+  </p>
+
+  <p>
+    <label for="duartion">DURATION</label>
+    <input class="input-group" type="number" id="duartion" name="duration" [(ngModel)]="duration" />
+  </p>
+
+  <p class="actions">
+    <button type="submit">Calculate</button>
+  </p>
+</form>
