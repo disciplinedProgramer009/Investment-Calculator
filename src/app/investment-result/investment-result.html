@@ -1,0 +1,24 @@
+<table>
+  <thead>
+    <tr>
+      <th>Year</th>
+      <th>Interest</th>
+      <th>Value End Of Year</th>
+      <th>Annual Investment</th>
+      <th>Total Interest</th>
+      <th>Total Amount Invested</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (item of this.calculateService.calculateInvestment(); track $index){
+    <tr>
+      <td>{{ item.year }}</td>
+      <td>{{ item.interest | number : '1.0-2' }}</td>
+      <td>{{ item.valueEndOfYear | number : '1.0-2' }}</td>
+      <td>{{ item.annualInvestment | number : '1.0-2' }}</td>
+      <td>{{ item.totalInterest | number : '1.0-2' }}</td>
+      <td>{{ item.totalAmountInvested | number : '1.0-2' }}</td>
+    </tr>
+    }
+  </tbody>
+</table>
